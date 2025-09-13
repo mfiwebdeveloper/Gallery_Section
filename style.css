@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.heading-subheading{
+    padding: 150px 0 0 0 ;
+    text-align: center;
+    font-family: "Arimo", sans-serif;
+}
+
+.heading-subheading h1{
+    font-size: 40px;
+    color: green;
+    font-family: "Arimo", sans-serif;
+    margin-bottom: 25px;
+}
+
+.heading-subheading p{
+    font-size: 18px;
+    font-family: "Arimo", sans-serif;
+    font-weight: 200;
+    line-height: 25px;
+    color: #777;
+}
+
+.parents{
+    margin: 1% 15%;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    align-content: center;
+    gap: 15px;
+
+}
+
+.child-single{
+    border: 1px solid green;
+    border-radius: 5px;
+}
+
+.image img{
+    width: 100%;
+    transition: 1s;
+}
+
+.child-single .image:hover img{
+    transform: scale(.9);
+    
+}
+
+.content-text{
+    padding: 10px 15px 30px 15px;    
+}
+
+.content-text h3{
+    font-size: 30px;
+    color: green;
+    line-height: 15px;
+    font-family: "Arimo", sans-serif;
+}
+
+.content-text p{
+    font-size: 18px;
+    font-family: "Arimo", sans-serif;
+    font-weight: 200;
+    line-height: 25px;
+    margin: 20px 0;
+    text-align: justify;
+    color: #777;
+}
+
+.content-text a{
+    display: inline-block;
+    background-color: green;
+    color: white;
+    font-size: 16px;
+    font-family: "Arimo", sans-serif;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease ease-in-out;
+}
+
+.content-text a:hover{
+    transform: rotate(8deg);
+}
+
+/******** RESPONSIVE CODDING START*****/
+
+@media only screen and (max-width:600px){
+    .parents{
+        margin: 2% 3%;
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        gap: 15px;
+
+}
+
+    .heading-subheading{
+        padding: 25px;
+}
+}
+
+@media only screen and ((min-width:601px) and (max-width:1000px)){
+    .parents{
+        margin: 3% 6%;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+}
+    .heading-subheading{
+        padding: 30px;
+}
+}
+
+@media only screen and ((min-width:1001px) and (max-width:1200px)){
+    .heading-subheading{
+        padding: 150px 0 0 0 ;
+        text-align: center;
+        font-family: "Arimo", sans-serif;
+
+
+}}
